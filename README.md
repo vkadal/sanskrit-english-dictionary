@@ -94,7 +94,7 @@ You can decompress them with:
 gunzip unified_dictionary_multi.json.gz
 gunzip unified_dictionary_multi_list.json.gz
 
-Links for dirett download from Google Drvie
+Links for direct download from Google Drive
 unified_dictionary_multi_list.json    https://drive.google.com/file/d/1QIBm7IJ2eybkMZe7540GrgDNSyrnaU3A/view?usp=drive_link
 unified_dictionary_multi.json  https://drive.google.com/file/d/1N-kel2Ee7fV0n5fnaSNnzsLpqpvvRQP1/view?usp=drive_link
 unified_dictionary.csv  https://drive.google.com/file/d/111EzRVd47ZuBkK11sLPwlUJ3N445gp9b/view?usp=drive_link
