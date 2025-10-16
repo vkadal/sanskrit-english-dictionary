@@ -10,12 +10,12 @@ This repository contains a **cleaned and unified Sanskrit–English dictionary**
   The main dictionary file (162,542 entries).  
   Columns: `slp1, iast, deva, gloss, source, L, H, key2`
 
-- **unified_dictionary_multi.json**  
-  JSON version of the dictionary. Each entry is indexed by `slp1`, `iast`, and `deva`.  
+- **unified_dictionary_multi.json.gz**  
+  JSON version of the dictionary (gzipped). Each entry is indexed by `slp1`, `iast`, and `deva`.  
   ⚠️ Duplicates are overwritten.
 
-- **unified_dictionary_multi_list.json**  
-  JSON version (preferred). Duplicate keys are preserved as **lists of entries**.
+- **unified_dictionary_multi_list.json.gz**  
+  JSON version (gzipped, preferred). Duplicate keys are preserved as **lists of entries**.
 
 ---
 
@@ -41,9 +41,9 @@ The **gloss column** was cleaned in several passes:
 ### 3. JSON Conversion
 - Converted CSV to JSON for easier programmatic use.  
 - Each entry is indexed by `slp1`, `iast`, and `deva`.  
-- Two modes:
-  - **Overwrite mode**: one entry per key (`unified_dictionary_multi.json`)  
-  - **List mode**: all duplicates preserved as lists (`unified_dictionary_multi_list.json`)
+- Two modes:  
+  - **Overwrite mode**: one entry per key (`unified_dictionary_multi.json.gz`)  
+  - **List mode**: all duplicates preserved as lists (`unified_dictionary_multi_list.json.gz`)
 
 ---
 
@@ -70,19 +70,32 @@ This ensures the pipeline can be reproduced **with ChatGPT guidance** without ne
 
 ---
 
-## 🚀 Next Steps
-
-- Use this JSON in APIs or dictionary apps.  
-- Extend gloss cleaning rules as needed.  
-- Publish online for easy Sanskrit–English lookup.  
 ## 🤖 Acknowledgements
 
 This dictionary was generated and cleaned with the assistance of **ChatGPT (OpenAI)**.  
 All Python scripts for cleaning and conversion were drafted interactively, refined, and executed locally.  
 
-### Disclaimer
+---
+
+## ⚠️ Disclaimer
+
 - The **source dictionaries** come from the Cologne Sanskrit Lexicon (C-SALT), and their licenses apply.  
 - The **cleaning process** was semi-automated with AI help. While care was taken to preserve meaning, **some errors or omissions may remain**.  
 - Users are encouraged to validate entries before relying on them for academic or production use.  
-Large JSON files are stored as .json.gz. Decompress with gunzip filename.json.gz
+
+---
+
+## 📦 Large JSON Files
+
+⚠️ Note: Large JSON files are stored in this repo as `.json.gz` to stay under GitHub’s 100 MB limit.  
+You can decompress them with:
+
+```bash
+gunzip unified_dictionary_multi.json.gz
+gunzip unified_dictionary_multi_list.json.gz
+
+Links for dirett download from Google Drvie
+unified_dictionary_multi_list.json    https://drive.google.com/file/d/1QIBm7IJ2eybkMZe7540GrgDNSyrnaU3A/view?usp=drive_link
+unified_dictionary_multi.json  https://drive.google.com/file/d/1N-kel2Ee7fV0n5fnaSNnzsLpqpvvRQP1/view?usp=drive_link
+unified_dictionary.csv  https://drive.google.com/file/d/111EzRVd47ZuBkK11sLPwlUJ3N445gp9b/view?usp=drive_link
 
