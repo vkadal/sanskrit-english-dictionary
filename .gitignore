@@ -1,0 +1,14 @@
+# Ignore caches and intermediates
+*.sqlite
+*.jsonl
+*.zip
+*.bak
+*.tmp
+*.log
+
+# System/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+
